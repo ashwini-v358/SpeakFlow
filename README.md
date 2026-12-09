@@ -217,3 +217,17 @@ Deployment, hosted database creation, provider account authorization, and an end
 - The transcript language field is a user-selected label; the Live API performs automatic recognition but does not currently populate a detected-language code in this application.
 - WebSocket sessions are limited to nine minutes; start a new session to continue.
 - Browser microphone access requires permission and HTTPS outside localhost.
+## Project Features
+
+- Real-time microphone audio capture.
+- WebSocket-based audio communication.
+- Gemini Live API integration.
+- PostgreSQL database integration.
+- Transcription history dashboard.
+- Backend API built using Node.js and Express.
+
+## Testing
+
+- Backend tests using Jest and Supertest.
+- Frontend lint checks.
+- Production build verification.
